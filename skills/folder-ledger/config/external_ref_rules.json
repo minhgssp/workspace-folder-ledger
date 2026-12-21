@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0.0",
+  "description": "External reference document globs whose broken links are reported separately as external_ref_links warnings instead of internal SSOT broken links.",
+  "source_path_globs": [
+    "*external_ref_*",
+    "*vendor_docs/*"
+  ],
+  "target_path_globs": []
+}

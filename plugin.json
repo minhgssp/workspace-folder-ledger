@@ -1,0 +1,21 @@
+{
+  "name": "workspace-folder-ledger",
+  "displayName": "Workspace Folder Ledger",
+  "version": "1.1.0",
+  "description": "4-Layer SQLite WAL disk audit ledger, symlink/junction anchor guard, 0-Delete quarantine with instant rollback, Markdown link graph rewriter, 5-column Executive Excel compiler, CLI & MCP server.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run folder_ledger_cli.py doctor inspect --json to verify runtime DB outside Git",
+    "Merge staged sub-agent audit findings safely with ledger stage-merge --confirm",
+    "Compile synchronized Markdown summary and 5-column Excel workbook via ledger compile"
+  ],
+  "author": {
+    "name": "minhgssp",
+    "url": "https://github.com/minhgssp"
+  },
+  "homepage": "https://github.com/minhgssp/workspace-folder-ledger",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/minhgssp/workspace-folder-ledger.git"
+  }
+}

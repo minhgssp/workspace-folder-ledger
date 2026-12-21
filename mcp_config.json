@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "folder-ledger-mcp": {
+      "command": "python",
+      "args": [
+        "${PLUGIN_ROOT}/skills/folder-ledger/scripts/folder_ledger_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "FOLDER_LEDGER_DATA_DIR": "${PLUGIN_DATA}"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "ssot_domain_prefixes": ["docs", "src", "projects", "notes", "packages", "services"],
+  "operational_prefixes": ["sprints", "archive", "_temp", "temp", "raw", "plans", "scratch"],
+  "stray_skip_dirs": [
+    ".git",
+    ".agents",
+    ".claude",
+    ".pytest_cache",
+    ".ruff_cache",
+    "node_modules",
+    ".venv",
+    "venv",
+    "__pycache__",
+    "SPRINTS",
+    "Archive",
+    "_ARCHIVE",
+    "_TEMP"
+  ],
+  "stray_whitelisted_rel": [],
+  "memory_walk_roots": ["docs", "projects"],
+  "extra_ssot_index_paths": []
+}

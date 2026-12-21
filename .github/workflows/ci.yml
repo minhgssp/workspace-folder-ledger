@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-and-probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip pytest -r requirements.txt
+      - name: Run unit and compatibility tests
+        run: pytest -p no:asyncio skills/folder-ledger/tests skills/folder/tests
+      - name: Probe MCP server self-test
+        run: python skills/folder-ledger/scripts/folder_ledger_mcp_server.py --self-test --json
